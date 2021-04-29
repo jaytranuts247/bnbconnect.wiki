@@ -18,7 +18,7 @@
 
 ## Booking 
 * GET/api/bookings/:id - get all bookings of current user or listing
-* [comment]: <> (create review for specific listings, filtered by user id or listing id )
+*[comment]: <> (create review for specific listings, filtered by user id or listing id )
 
 * POST/api/listings/:id/bookings - create new booking for specific listings
 * PATCH/api/bookings - Edit bookings Info

@@ -25,6 +25,6 @@
 
 ## Review 
 * GET/api/reviews/:id - get all reviews for current user
-* POST/api/listings/:id/reviews - create new review for specific listings (listing ID)
+* POST/api/listings/:id/reviews - create new review for specific listings (listing id)
 * PATCH/api/reviews/:id - update review
 * DELETE/api/reviews/:id - delete specific reviews

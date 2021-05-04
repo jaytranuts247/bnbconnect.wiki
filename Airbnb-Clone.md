@@ -17,14 +17,14 @@
 * GET/api/listings/:id - get details of specific listing
 
 ## Booking 
-* GET/api/bookings/:id - get all bookings of current user or listing 
-* POST/api/listings/:id/bookings - create new booking for specific listings
-* PATCH/api/bookings - Edit bookings Info
-* DELETE/api/bookings - Delete all bookings
+* GET/api/bookings/:userId - get all bookings of current user or listing 
+* POST/api/bookings - create new booking for specific listings
+* PATCH/api/bookings/:bookingId - Edit bookings Info
+* DELETE/api/bookings/:bookingId - Delete all bookings
 * DELETE/api/bookings/:id - delete specific bookings 
 
 ## Review 
-* GET/api/reviews/:id - get all reviews for current user
-* POST/api/listings/:id/reviews - create new review for specific listings (listing id)
-* PATCH/api/reviews/:id - update review
-* DELETE/api/reviews/:id - delete specific reviews
+* GET/api/reviews/:listingId - get all reviews for current listing
+* POST/api/reviews - create new review for specific listings (listing id)
+* PATCH/api/reviews/:reviewId - update review
+* DELETE/api/reviews/:reviewId - delete specific reviews

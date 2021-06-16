@@ -1,6 +1,6 @@
 # Database Schema
 
-* Users
+### Users
 
 | column name | data type | 
 | ----------- | --------- | 
@@ -11,8 +11,7 @@
 | password | string | 
 | timestamps||
 
-
-* Bookings 
+### Bookings 
 
 | column name | data type | 
 | ----------- | --------- | 
@@ -23,7 +22,7 @@
 | createdAt | Date |
 | updatedAt | Date |
 
-* Listing
+### Listing
 
 | column name | data type | 
 | ----------- | --------- | 
@@ -50,4 +49,28 @@
 |listingLink|string|
 
 
-* Reviews
+### Reviews
+
+| column name | data type | 
+| ----------- | --------- | 
+|listing_id|String|
+|  author_id|String|
+|  author_name|String|
+|  reviewContent|String|
+|  accuracy|Number|
+|  communication|Number|
+|  cleanliness|Number|
+|  location|Number|
+|  checkin|Number|
+|  value|Number|
+|  createdAt|Date|
+|  updatedAt| Date|
+
+### Profile 
+
+| column name | data type | 
+| ----------- | --------- | 
+|user_id|String|
+|intro|String|
+|createdAt| Date|
+|updatedAt| Date|

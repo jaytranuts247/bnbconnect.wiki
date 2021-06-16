@@ -4,7 +4,7 @@
 
 | column name | data type | remarks |
 | ----------- | --------- | ------- |
-| id | integer ||
+| id | ObjectId ||
 | firstName | string ||
 | lastName | string ||
 | email | string | unique |
@@ -15,6 +15,7 @@
 
 | column name | data type | 
 | ----------- | --------- | 
+| id | ObjectId ||
 | listing_id | string | 
 | guest_id | string |
 | checkIn | Date |
@@ -26,6 +27,7 @@
 
 | column name | data type | 
 | ----------- | --------- | 
+| id | ObjectId |
 |title|string|
 |type|string|
 |location|string|
@@ -53,6 +55,7 @@
 
 | column name | data type | 
 | ----------- | --------- | 
+| id | ObjectId ||
 |listing_id|String|
 |  author_id|String|
 |  author_name|String|
@@ -70,6 +73,7 @@
 
 | column name | data type | 
 | ----------- | --------- | 
+| id | ObjectId ||
 |user_id|String|
 |intro|String|
 |createdAt| Date|

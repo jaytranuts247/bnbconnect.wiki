@@ -2,13 +2,13 @@
 
 ### Users
 
-| column name | data type | 
-| ----------- | --------- | 
-| id | integer | 
-| firstName | string | 
-| lastName | string | 
-| email | string | 
-| password | string | 
+| column name | data type | remarks |
+| ----------- | --------- | ------- |
+| id | integer ||
+| firstName | string ||
+| lastName | string ||
+| email | string | unique |
+| password | string ||
 | timestamps||
 
 ### Bookings 
